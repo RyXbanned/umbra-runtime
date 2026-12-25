@@ -1,0 +1,21 @@
+# Build outputs
+build/
+bin/
+test/out/
+test/*.exe
+test/*.dll
+
+# Archives and logs
+*.zip
+*.log
+*.tmp
+
+# Tooling
+.vs/
+.vscode/
+*.user
+*.suo
+*.obj
+*.o
+*.pdb
+*.ilk
